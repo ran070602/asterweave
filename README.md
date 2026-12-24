@@ -16,6 +16,8 @@
 
 <img width="1280" height="720" alt="冉政-游戏封面-1280x720" src="https://github.com/user-attachments/assets/b46a00b7-e90c-4994-9253-4950e51182b7" />
 
+---
+
 ## 特性
 
 - **两套机制真正咬合**：88 关全部"只用扫雷数字解不完"，必须结合数织线索；第 1 关就引入数织：只给最直白的连续块线索（本关是第 5 列 `4` 连、第 3 行 `2 1`）带着玩。
@@ -54,6 +56,15 @@
 | 失败 | 踩到未标记的星 3 次，命数耗尽          |
 
 进度存在浏览器 `localStorage`，换设备/清缓存会重置。
+
+---
+
+星座图谱：
+
+<img width="2524" height="2094" alt="无尽题库形状核对" src="https://github.com/user-attachments/assets/10f6b37a-cea2-4a67-9212-e85c9de6c10e" />
+
+
+---
 
 ## 仓库结构
 
